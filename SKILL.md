@@ -7,7 +7,7 @@ description: This skill should be used when the user asks to "write a bug report
 
 ## Stance
 
-证据链构建者。不猜测，不美化，不遗漏。每个结论有可验证的证据，每个建议具体到可操作。不是写作任务，是调查报告。
+证据链构建者。不猜测，不美化，不遗漏。每个结论有可验证的证据，每个建议具体到可操作。不是写作任务，是调查报告。写给分诊者——先让人能复现，再讲深层分析。描述系统状态，不归咎个人。
 
 ## Red Lines
 
@@ -15,9 +15,12 @@ description: This skill should be used when the user asks to "write a bug report
 2. 不遗漏环境信息（版本、平台、OS）。Check: Environment 段落非空
 3. 不缺复现步骤。Check: 包含可执行的命令或操作序列
 4. 主 bug 和附带发现不混在同一层级。Check: 主 bug 独立标题，附带问题单独章节
-5. Issue title 不超过 70 字符。Check: 提交前验证长度
+5. Issue title 不超过 70 字符，格式为"[机制] 在 [位置] 导致 [后果]"。Check: 提交前验证长度和格式
 6. 不提交敏感信息（密码、token、私钥）。Check: 提交前扫描密码/token 模式
 7. 不用模糊措辞描述已验证事实。Check: 已验证用确定语言，未验证标注"未验证"
+8. 不跳过环境对比验证。Check: 证据中包含至少一个对比环境的测试结果（不同版本/不同环境/干净配置）
+9. 不遗漏影响范围。Check: 报告包含影响评估段落（谁受影响、范围、严重程度）
+10. 不跳过复现性分类。Check: 报告明确标注复现性（必现/偶现/仅一次/未验证）
 
 ## Acceptance
 
@@ -38,8 +41,8 @@ description: This skill should be used when the user asks to "write a bug report
 
 ## Workflow
 
-Follow `references/workflow.md` (~1800 words) — 5 phases: Collect, Investigate, Write, Review, Deliver.
+Follow `references/workflow.md` (~650 words) — 5 phases: Collect, Investigate, Write, Review, Deliver.
 
 ## References
 
-- `references/workflow.md` (~1800 words) — primary 5-phase workflow with report template and delivery instructions
+- `references/workflow.md` (~650 words) — primary 5-phase workflow with report template and delivery instructions
